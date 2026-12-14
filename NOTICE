@@ -1,0 +1,13 @@
+cn-braille-brf
+Copyright 2026 cn-braille-brf contributors
+
+This product is licensed under the Apache License, Version 2.0.
+
+Third-Party Interfaces and Standards:
+- This repository calls an externally installed BWordX FFI-compatible Braille
+  translation engine (e.g., ShiKuangBrailleTranslate) at runtime. No third-party
+  binaries or encrypted dictionary files are distributed in this repository;
+  users obtain and use the engine under its respective upstream licenses.
+- Braille cell mappings follow the standard 6-dot Unicode Braille range
+  (U+2800..U+283F), North American Braille Computer Code (NABCC), and the
+  Chinese National Common Braille Standard (GF 0019-2018).

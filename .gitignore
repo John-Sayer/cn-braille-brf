@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+dist/
+build/
+work/
+out/
+*.brf
+*.jsonl
+engine/
